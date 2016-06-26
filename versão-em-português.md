@@ -1,6 +1,6 @@
 Bem vindo ao wiki blue crystal (BluC)!
 
-Conheça o nosso site em <a href="http://www.bluecryst.al" target="_blank">
+Conheça o nosso site em <a href="http://www.bluecryst.al" target="_blank">www.bluecryst.al</a>
 
 # Arquitetura
 Orientado ao Serviço (SOA) seguindo a filosofia de <a href="http://martinfowler.com/articles/microservices.html" target="_blank"> Microservices</a>.
