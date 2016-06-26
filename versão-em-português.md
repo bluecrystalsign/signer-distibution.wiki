@@ -9,7 +9,7 @@ Para utilizar o BluC você precisará implantar o serviço em seu ambiente (homo
 
 Mas para acesso local aos componentes criptográficos através do navegador, você pode escolher entre diversos componentes criptográficos: ActiveX, Applet (MS-CAPI), Applet (PKCS#11), DLL MS-CAPI (32 e 64 bits), Extensão do Chrome (com componente nativo Windows) e aplicação 'tray' (para o Windows).
 
-# Tutorial de 2 minutos
+# Comece a usar agora
 Se você quiser começar a usar a solução imediatamente, siga o <a href="https://github.com/bluecrystalsign/signer-distibution/blob/master/Manual%20de%20Instala%C3%A7%C3%A3o.pdf" target="_blank"> Manual</a>.
 
 # Componentes principais  
@@ -17,9 +17,11 @@ Se você quiser começar a usar a solução imediatamente, siga o <a href="https
 ## Servidores
 
 ### Serviço de criação e validação de assinaturas
-* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/bin/server/" target="_blank">binário (war) do serviço (bluc.war)</a>
+* Baixe o <a href="https://github.com/bluecrystalsign/signer-distibution/blob/master/bluc.war" target="_blank">binário (war) do serviço (bluc.war)</a>
 
-* Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Java%20Server/bluecrystal.ws.tc_1" target="_blank">fonte do serviço</a>
+* Baixe o <a href="https://github.com/bluecrystalsign/signer-distibution/blob/master/bluc.war" target="_blank">binário da aplicação exemplo</a>
+
+* Veja os <a href="https://github.com/bluecrystalsign/signer-source" target="_blank">fonte do serviço</a>
 
 Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de propriedades]] e o [[repositório de AC]]
 
@@ -30,9 +32,9 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 * Não precisa baixar 'conteúdo ativo', pois deve ser pre instalado no computador do usuário
 * A instalação pode ser feita centralizadamente pela TI em 'silent mode'
 
-* Baixe o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/bin/client/CAPI/ActiveX" target="_blank">binário</a>
+* Baixe o <a href="https://github.com/bluecrystalsign/signer-distibution/blob/master/instalador_windows.zip" target="_blank">binário</a>
 
-* Veja o <a href="https://github.com/bluecrystalsign/bluecrystal-signer/tree/master/v1/src/Visual%20Studio%202013" target="_blank">fonte</a>
+* Veja o <a href="https://github.com/bluecrystalsign/signer-source-vstudio" target="_blank">fonte</a>
 
 **Exemplos**
 * Assinando no <a href="https://github.com/bluecrystalsign/bluecrystal-signer/blob/master/v1/src/Java%20Server/bluecrystal.example.web/WebContent/index.html" target="_blank">formato ADRB 2.1</a> compativel com o <a href="http://www.iti.gov.br/legislacao/143-icp-brasil/legislacao/790-doc-icp" target="_blank">DOC-ICP-15 da ICP-Brasil</a>
