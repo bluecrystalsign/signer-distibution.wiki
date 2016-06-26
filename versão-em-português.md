@@ -27,8 +27,18 @@ Existem 2 componentes importantes para o sucesso desse deploy: [[arquivo de prop
 
 ## Clientes
 
+### Rest Signer (apliação Tray)
+* Suporte a todos os navegadores no Windows
+* Pode ser usado sem precisar instalar Java
+* Não precisa baixar 'conteúdo ativo', pois deve ser pre instalado no computador do usuário
+* A instalação pode ser feita centralizadamente pela TI em 'silent mode'
+
+* Baixe o <a href="https://github.com/bluecrystalsign/signer-distibution/blob/master/instalador_windows.zip" target="_blank">binário</a>
+
+* Veja o <a href="https://github.com/bluecrystalsign/signer-other-source" target="_blank">fonte</a>
+
 ### Extensão Chrome
-* Suporte a ao Chrome no Windows
+* Suporte ao Chrome no Windows
 * Pode ser usado sem precisar instalar Java
 * Não precisa baixar 'conteúdo ativo', pois deve ser pre instalado no computador do usuário
 * A instalação pode ser feita centralizadamente pela TI em 'silent mode'
